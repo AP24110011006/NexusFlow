@@ -47,12 +47,19 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 ### 2.10 Tactile Segmented Control (`frontend/src/components/common/SegmentedControl.jsx`)
 - Sliding pill view switcher with WAI-ARIA radio group semantics and arrow-key navigation.
 
-### 2.11 Architectural Documentation
+### 2.11 Dual-Mode Range Slider (`frontend/src/components/common/Slider.jsx`)
+- Precision threshold input combining visual range slider with direct numeric input box and unit badges.
+
+### 2.12 Visual Rule Canvas Orchestrator (`frontend/src/components/common/RuleCanvas.jsx`)
+- Interactive node-link canvas assembling Trigger, Condition, and Action nodes with animated Bezier curves and zoom controls.
+
+### 2.13 Architectural Documentation
 - [`frontend/docs/week3-drawer-and-slideover-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-drawer-and-slideover-patterns.md) — Slide-over UX guide
 - [`frontend/docs/week3-visual-rule-builder-specs.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-builder-specs.md) — Visual flow builder specifications
 - [`frontend/docs/week3-timeline-and-audit-ui-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-timeline-and-audit-ui-patterns.md) — Timeline & connector math guide
 - [`frontend/docs/week3-visual-theming-and-tag-filtering-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-theming-and-tag-filtering-patterns.md) — Theming & taxonomy UX patterns
 - [`frontend/docs/week3-metadata-editors-and-segmented-navigation.md`](file:///c:/NexusFlow/frontend/docs/week3-metadata-editors-and-segmented-navigation.md) — Metadata & segmented control guide
+- [`frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md) — Rule canvas & orchestration guide
 
 ---
 
@@ -64,4 +71,4 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 **Likhitha**  
 Frontend Core Lead / Web Development Intern  
 Infotact Solutions  
-Date: 27 November 2026
+Date: 30 November 2026

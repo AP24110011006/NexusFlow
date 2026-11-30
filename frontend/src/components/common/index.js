@@ -30,3 +30,5 @@ export { default as ColorPicker } from './ColorPicker';
 export { default as FilterChipBar } from './FilterChipBar';
 export { default as KeyValueEditor } from './KeyValueEditor';
 export { default as SegmentedControl } from './SegmentedControl';
+export { default as Slider } from './Slider';
+export { default as RuleCanvas } from './RuleCanvas';
