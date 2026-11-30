@@ -18,3 +18,4 @@ export { default as VibrationSpectrogramWidget } from './VibrationSpectrogramWid
 export { default as EnergySustainabilityWidget } from './EnergySustainabilityWidget';
 export { default as PredictiveMaintenanceWidget } from './PredictiveMaintenanceWidget';
 export { default as SensorFusionWidget } from './SensorFusionWidget';
+export { default as RootCauseAnalysisWidget } from './RootCauseAnalysisWidget';
