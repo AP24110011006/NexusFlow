@@ -16,3 +16,4 @@ export * from './spectralMath';
 export * from './energyAnalyticsMath';
 export * from './predictiveRulMath';
 export * from './sensorFusionMath';
+export * from './faultTreeMath';
