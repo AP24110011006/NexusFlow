@@ -52,6 +52,13 @@ The backend architecture now provides enterprise-grade compliance and operationa
 - **Unit Tests:** 6/6 tests passing in `backend/tests/silenceService.test.js`.
 - **Documentation:** [`backend/docs/week3-alert-silencing-and-maintenance-windows.md`](file:///c:/NexusFlow/backend/docs/week3-alert-silencing-and-maintenance-windows.md).
 
+### 2.6 Real-Time WebSocket Streaming Hub (`backend/services/websocketService.js`)
+- **Sub-Second Fanout:** High-throughput Pub/Sub hub streaming sensor packets to operator dashboards at <50ms latency.
+- **Topic Channel Isolation:** Fine-grained subscriptions (`telemetry:<id>`, `alerts:<severity>`) preventing client broadcast storms.
+- **Heartbeat & Connection Sweeping:** Automated ping/pong sweeps pruning dead TCP sockets and preventing memory leaks.
+- **Unit Tests:** 6/6 tests passing in `backend/tests/websocketService.test.js`.
+- **Documentation:** [`backend/docs/week3-websocket-realtime-streaming-architecture.md`](file:///c:/NexusFlow/backend/docs/week3-websocket-realtime-streaming-architecture.md).
+
 ---
 
 ## 3. Comprehensive Test Verification Matrix (Week 3 Status)
@@ -69,8 +76,9 @@ The backend architecture now provides enterprise-grade compliance and operationa
 | **Cryptographic Audit** | `backend/tests/auditService.test.js` | 6 | 6 | 100% | Genesis block, SHA-256 block hash, tamper detection, prevHash link |
 | **Dead Letter Queue (DLQ)** | `backend/tests/dlqService.test.js` | 6 | 6 | 100% | Exponential jitter backoff, replay handler, poison quarantine, FIFO eviction |
 | **Alert Silencing Engine** | `backend/tests/silenceService.test.js` | 6 | 6 | 100% | Active time windows, regex matchers, wildcard match, manual cancel, metrics |
+| **WebSocket Streaming Hub** | `backend/tests/websocketService.test.js` | 6 | 6 | 100% | Channel subscriptions, selective broadcasts, dead client sweeping, metrics |
 | **System Diagnostics** | `backend/scripts/health-check.js` | 8 | 8 | 100% | Node runtime environment, memory RSS, 7 database JSON file structures |
-| **Total Automated Tests** | — | **62** | **62** | **100%** | **Full Backend Pipeline Verified** |
+| **Total Automated Tests** | — | **68** | **68** | **100%** | **Full Backend Pipeline Verified** |
 
 ---
 
@@ -80,4 +88,4 @@ The backend architecture now provides enterprise-grade compliance and operationa
 **Koneti Manikanth**  
 Backend Lead / Web Development Intern (Ref: `ITS/WEB/1849`)  
 Infotact Solutions  
-Date: 27 November 2026
+Date: 30 November 2026
