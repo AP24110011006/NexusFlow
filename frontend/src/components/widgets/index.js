@@ -19,3 +19,4 @@ export { default as EnergySustainabilityWidget } from './EnergySustainabilityWid
 export { default as PredictiveMaintenanceWidget } from './PredictiveMaintenanceWidget';
 export { default as SensorFusionWidget } from './SensorFusionWidget';
 export { default as RootCauseAnalysisWidget } from './RootCauseAnalysisWidget';
+export { default as SlaForecastWidget } from './SlaForecastWidget';
