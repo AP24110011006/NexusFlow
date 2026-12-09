@@ -22,6 +22,7 @@ const logRoutes = require('./routes/logRoutes');
 const settingsRoutes = require('./routes/settingsRoutes');
 const simulatorRoutes = require('./routes/simulatorRoutes');
 const webhookRoutes = require('./routes/webhookRoutes');
+const governanceRoutes = require('./routes/governanceRoutes');
 
 const app = express();
 const server = http.createServer(app);
@@ -81,6 +82,7 @@ app.use('/api/logs', logRoutes);
 app.use('/api/settings', settingsRoutes);
 app.use('/api/simulator', simulatorRoutes);
 app.use('/api/webhooks', webhookRoutes);
+app.use('/api/governance', governanceRoutes);
 
 // Global Error Handler
 app.use((err, req, res, next) => {

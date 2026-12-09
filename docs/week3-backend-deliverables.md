@@ -59,6 +59,12 @@ The backend architecture now provides enterprise-grade compliance and operationa
 - **Unit Tests:** 6/6 tests passing in `backend/tests/websocketService.test.js`.
 - **Documentation:** [`backend/docs/week3-websocket-realtime-streaming-architecture.md`](file:///c:/NexusFlow/backend/docs/week3-websocket-realtime-streaming-architecture.md).
 
+### 2.7 Governance & Compliance REST API (`/api/governance`)
+- **Controller & Routes:** `backend/controllers/governanceController.js` and `backend/routes/governanceRoutes.js` mounted in `backend/server.js`.
+- **RBAC Guardrails & Audit Trail:** Protects escalation, DLQ, silence, and audit endpoints via `requirePermission` / `requireRole` and logs mutations to the SHA-256 ledger.
+- **Unit Tests:** 6/6 tests passing in `backend/tests/governanceController.test.js`.
+- **Documentation:** [`backend/docs/week3-governance-api-contracts.md`](file:///c:/NexusFlow/backend/docs/week3-governance-api-contracts.md).
+
 ---
 
 ## 3. Comprehensive Test Verification Matrix (Week 3 Status)
@@ -77,8 +83,9 @@ The backend architecture now provides enterprise-grade compliance and operationa
 | **Dead Letter Queue (DLQ)** | `backend/tests/dlqService.test.js` | 6 | 6 | 100% | Exponential jitter backoff, replay handler, poison quarantine, FIFO eviction |
 | **Alert Silencing Engine** | `backend/tests/silenceService.test.js` | 6 | 6 | 100% | Active time windows, regex matchers, wildcard match, manual cancel, metrics |
 | **WebSocket Streaming Hub** | `backend/tests/websocketService.test.js` | 6 | 6 | 100% | Channel subscriptions, selective broadcasts, dead client sweeping, metrics |
+| **Governance API Controller** | `backend/tests/governanceController.test.js` | 6 | 6 | 100% | Escalation ack + ledger logging, RBAC endpoints, silence CRUD, DLQ & WS stats |
 | **System Diagnostics** | `backend/scripts/health-check.js` | 8 | 8 | 100% | Node runtime environment, memory RSS, 7 database JSON file structures |
-| **Total Automated Tests** | — | **68** | **68** | **100%** | **Full Backend Pipeline Verified** |
+| **Total Automated Tests** | — | **74** | **74** | **100%** | **Full Backend Pipeline Verified** |
 
 ---
 
@@ -88,4 +95,4 @@ The backend architecture now provides enterprise-grade compliance and operationa
 **Koneti Manikanth**  
 Backend Lead / Web Development Intern (Ref: `ITS/WEB/1849`)  
 Infotact Solutions  
-Date: 30 November 2026
+Date: 09 December 2026
