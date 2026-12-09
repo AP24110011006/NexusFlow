@@ -32,3 +32,5 @@ export { default as KeyValueEditor } from './KeyValueEditor';
 export { default as SegmentedControl } from './SegmentedControl';
 export { default as Slider } from './Slider';
 export { default as RuleCanvas } from './RuleCanvas';
+export { default as CommandPalette } from './CommandPalette';
+export { default as ConfirmDialog } from './ConfirmDialog';

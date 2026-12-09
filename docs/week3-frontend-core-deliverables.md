@@ -53,13 +53,20 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 ### 2.12 Visual Rule Canvas Orchestrator (`frontend/src/components/common/RuleCanvas.jsx`)
 - Interactive node-link canvas assembling Trigger, Condition, and Action nodes with animated Bezier curves and zoom controls.
 
-### 2.13 Architectural Documentation
+### 2.13 Keyboard-First Command Palette (`frontend/src/components/common/CommandPalette.jsx`)
+- Instant `Ctrl+K` quick launcher supporting fuzzy filtering, keyboard arrow navigation, and governance shortcuts.
+
+### 2.14 Critical Governance Confirmation Dialog (`frontend/src/components/common/ConfirmDialog.jsx`)
+- Accessible `alertdialog` modal safeguarding destructive mutations (DLQ purge, silence cancellation, failsafe overrides).
+
+### 2.15 Architectural Documentation
 - [`frontend/docs/week3-drawer-and-slideover-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-drawer-and-slideover-patterns.md) — Slide-over UX guide
 - [`frontend/docs/week3-visual-rule-builder-specs.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-builder-specs.md) — Visual flow builder specifications
 - [`frontend/docs/week3-timeline-and-audit-ui-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-timeline-and-audit-ui-patterns.md) — Timeline & connector math guide
 - [`frontend/docs/week3-visual-theming-and-tag-filtering-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-theming-and-tag-filtering-patterns.md) — Theming & taxonomy UX patterns
 - [`frontend/docs/week3-metadata-editors-and-segmented-navigation.md`](file:///c:/NexusFlow/frontend/docs/week3-metadata-editors-and-segmented-navigation.md) — Metadata & segmented control guide
 - [`frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md) — Rule canvas & orchestration guide
+- [`frontend/docs/week3-accessibility-and-keyboard-shortcuts.md`](file:///c:/NexusFlow/frontend/docs/week3-accessibility-and-keyboard-shortcuts.md) — Accessibility & keyboard shortcuts guide
 
 ---
 
@@ -71,4 +78,4 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 **Likhitha**  
 Frontend Core Lead / Web Development Intern  
 Infotact Solutions  
-Date: 30 November 2026
+Date: 09 December 2026
