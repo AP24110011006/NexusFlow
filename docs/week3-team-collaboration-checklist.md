@@ -105,12 +105,15 @@
 | **#49** | `manikanth` | Manikanth (Backend Lead) | WebSocket streaming hub, topic-based Pub/Sub channels, 6 unit tests & streaming architecture | **MERGED** |
 | **#50** | `likhitha` | Likhitha (Frontend Core) | RuleCanvas visual orchestrator, precision Slider, canvas UX guide & core deliverables update | **MERGED** |
 | **#51** | `harshitha` | Harshitha (Analytics) | Fault tree probability & Birnbaum math, RootCauseAnalysisWidget, RCA methodology & master index | **MERGED** |
+| **#52** | `manikanth` | Manikanth (Backend Lead) | Governance REST API controller, RBAC-guarded `/api/governance` routes, 6 unit tests & contracts | **MERGED** |
+| **#53** | `likhitha` | Likhitha (Frontend Core) | CommandPalette `Ctrl+K` launcher, ConfirmDialog alertdialog safeguard & accessibility guide | **MERGED** |
+| **#54** | `harshitha` | Harshitha (Analytics) | Holt SLA forecasting math, `SlaForecastWidget`, analytics report & `WEEK3_MASTER_INDEX.md` | **MERGED** |
 
 ---
 
 ## 4. Quality Assurance Summary
 
-- **Automated Backend Tests:** **68 / 68 Passed (100% Success Rate)** across all 12 test suites.
+- **Automated Backend Tests:** **74 / 74 Passed (100% Success Rate)** across all 13 test suites.
 - **Frontend Build Status:** Vite v5.4.21 production bundling passes cleanly with **0 errors and 0 warnings**.
 - **Sign-off Status:** **Week 3 Milestones Fully Completed & Verified for Evaluation**.
 
