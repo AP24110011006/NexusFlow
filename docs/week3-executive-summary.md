@@ -18,8 +18,8 @@ During **Week 3**, the engineering team achieved a complete industrial transform
 
 ## 2. Key Quantitative Milestones Achieved
 
-- **Pull Requests Merged to `main`:** **54 / 54 Pull Requests Merged** (Week 1: PRs #1–#18; Week 2: PRs #19–#33; Week 3: PRs #34–#54).
-- **Backend Test Suite:** **74 / 74 automated unit & integration tests passing (100% pass rate)**.
+- **Pull Requests Merged to `main`:** **57 / 57 Pull Requests Merged** (Week 1: PRs #1–#18; Week 2: PRs #19–#33; Week 3: PRs #34–#57).
+- **Backend Test Suite:** **80 / 80 automated unit & integration tests passing (100% pass rate)**.
 - **Frontend Production Build:** Vite v5.4.21 bundle passes with **0 errors and 0 warnings**.
 - **Team Hours Logged:** **164.0 productive team hours** logged for Week 3 across all three domain roles.
 

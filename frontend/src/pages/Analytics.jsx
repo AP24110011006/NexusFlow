@@ -25,6 +25,15 @@ import {
   Legend,
 } from 'recharts';
 import { analyticsAPI, deviceAPI } from '../api/client';
+import {
+  IncidentResponseScorecard,
+  VibrationSpectrogramWidget,
+  EnergySustainabilityWidget,
+  PredictiveMaintenanceWidget,
+  SensorFusionWidget,
+  RootCauseAnalysisWidget,
+  SlaForecastWidget,
+} from '../components/widgets';
 
 export default function Analytics() {
   const [range, setRange] = useState('24h');
@@ -377,6 +386,34 @@ export default function Analytics() {
             </tbody>
           </table>
         </div>
+      </div>
+
+      {/* Week 3 Industrial Prognostics, Reliability & Sustainability Analytics Suite */}
+      <div className="space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold text-white">
+              Industrial Prognostics, Diagnostics & Sustainability Suite
+            </h2>
+            <p className="text-xs text-slate-400">
+              Week 3 Analytics Engine: MTTA/MTTR Kinetics, DFT Spectral Harmonics, CEA Carbon Metering, RUL Weibull Prognostics, PCA Sensor Fusion & FTA Root Cause Analysis
+            </p>
+          </div>
+          <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 w-fit">
+            ISO 10816 · ISO 13374 · IEC 61025
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
+          <IncidentResponseScorecard />
+          <SlaForecastWidget />
+          <PredictiveMaintenanceWidget />
+          <SensorFusionWidget />
+          <RootCauseAnalysisWidget />
+          <VibrationSpectrogramWidget />
+        </div>
+
+        <EnergySustainabilityWidget />
       </div>
     </div>
   );
