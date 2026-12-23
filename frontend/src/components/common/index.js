@@ -34,3 +34,4 @@ export { default as Slider } from './Slider';
 export { default as RuleCanvas } from './RuleCanvas';
 export { default as CommandPalette } from './CommandPalette';
 export { default as ConfirmDialog } from './ConfirmDialog';
+export { default as NotificationCenter } from './NotificationCenter';

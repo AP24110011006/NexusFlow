@@ -59,7 +59,11 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 ### 2.14 Critical Governance Confirmation Dialog (`frontend/src/components/common/ConfirmDialog.jsx`)
 - Accessible `alertdialog` modal safeguarding destructive mutations (DLQ purge, silence cancellation, failsafe overrides).
 
-### 2.15 Architectural Documentation
+### 2.15 Governance Notification Center & API Client Bindings
+- [`frontend/src/components/common/NotificationCenter.jsx`](file:///c:/NexusFlow/frontend/src/components/common/NotificationCenter.jsx): Slide-over operator alert feed with unread indicator badge.
+- [`frontend/src/api/client.js`](file:///c:/NexusFlow/frontend/src/api/client.js): Added `webhookAPI` and `governanceAPI` Axios bindings for all Week 3 endpoints.
+
+### 2.16 Architectural Documentation
 - [`frontend/docs/week3-drawer-and-slideover-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-drawer-and-slideover-patterns.md) — Slide-over UX guide
 - [`frontend/docs/week3-visual-rule-builder-specs.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-builder-specs.md) — Visual flow builder specifications
 - [`frontend/docs/week3-timeline-and-audit-ui-patterns.md`](file:///c:/NexusFlow/frontend/docs/week3-timeline-and-audit-ui-patterns.md) — Timeline & connector math guide
@@ -67,6 +71,7 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 - [`frontend/docs/week3-metadata-editors-and-segmented-navigation.md`](file:///c:/NexusFlow/frontend/docs/week3-metadata-editors-and-segmented-navigation.md) — Metadata & segmented control guide
 - [`frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md`](file:///c:/NexusFlow/frontend/docs/week3-visual-rule-canvas-and-flow-orchestration.md) — Rule canvas & orchestration guide
 - [`frontend/docs/week3-accessibility-and-keyboard-shortcuts.md`](file:///c:/NexusFlow/frontend/docs/week3-accessibility-and-keyboard-shortcuts.md) — Accessibility & keyboard shortcuts guide
+- [`frontend/docs/week3-frontend-api-integration-guide.md`](file:///c:/NexusFlow/frontend/docs/week3-frontend-api-integration-guide.md) — Governance API hooks & notification guide
 
 ---
 
@@ -78,4 +83,4 @@ During **Week 3**, the frontend core engineering track delivered an extensive ex
 **Likhitha**  
 Frontend Core Lead / Web Development Intern  
 Infotact Solutions  
-Date: 09 December 2026
+Date: 23 December 2026

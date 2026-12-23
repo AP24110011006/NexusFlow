@@ -82,4 +82,26 @@ export const simulatorAPI = {
   inject: (data) => api.post('/simulator/inject', data),
 };
 
+export const webhookAPI = {
+  getAll: () => api.get('/webhooks'),
+  create: (data) => api.post('/webhooks', data),
+  delete: (id) => api.delete(`/webhooks/${id}`),
+  test: (data) => api.post('/webhooks/test', data),
+};
+
+export const governanceAPI = {
+  getEscalations: () => api.get('/governance/escalations'),
+  acknowledgeEscalation: (alertId, operator) => api.post(`/governance/escalations/${alertId}/acknowledge`, { operator }),
+  getRolePermissions: (role) => api.get(`/governance/rbac/roles/${role}`),
+  assignRole: (userId, role) => api.post('/governance/rbac/assign', { userId, role }),
+  getAuditTrail: (params) => api.get('/governance/audit', { params }),
+  verifyAuditIntegrity: () => api.get('/governance/audit/verify'),
+  getDlqEntries: (params) => api.get('/governance/dlq', { params }),
+  purgeDlq: (status = 'resolved') => api.delete('/governance/dlq/purge', { params: { status } }),
+  getSilences: (params) => api.get('/governance/silences', { params }),
+  createSilence: (data) => api.post('/governance/silences', data),
+  cancelSilence: (id) => api.delete(`/governance/silences/${id}`),
+  getWebSocketMetrics: () => api.get('/governance/websocket/metrics'),
+};
+
 export default api;
