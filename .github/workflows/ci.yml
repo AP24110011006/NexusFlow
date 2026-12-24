@@ -27,17 +27,11 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Run Rule Engine Unit Tests
-        run: node tests/ruleEngine.test.js
+      - name: Run All Backend Automated Test Suites (86 Tests)
+        run: npm test
 
-      - name: Run Telemetry Validation Tests
-        run: node tests/telemetryValidation.test.js
-
-      - name: Run Integration Tests
-        run: node tests/integration.test.js
-
-      - name: Run Backend Health Diagnostic
-        run: node scripts/health-check.js
+      - name: Run Backend & Week 3 Governance Diagnostics
+        run: npm run verify
 
   frontend-build:
     name: Frontend Production Build
