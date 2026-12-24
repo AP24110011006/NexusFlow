@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "verify:math": "node scripts/verify-analytics-math.mjs"
   },
   "dependencies": {
     "axios": "^1.6.8",
