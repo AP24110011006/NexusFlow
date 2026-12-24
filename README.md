@@ -77,14 +77,38 @@
    - External MQTT / LoRaWAN broker configuration settings.
    - Backend memory diagnostics and one-click Demo Data Reset.
 
+9. **Module 9: Enterprise Governance, RBAC & Resilience Console (`/governance`):**
+   - Multi-tier SLA escalation monitoring, operator acknowledgment, and live WebSocket Pub/Sub telemetry.
+   - Tamper-evident SHA-256 cryptographic audit ledger with live integrity verification (`Timeline`).
+   - Declarative maintenance silence windows (exact, wildcard, regex matchers) and Dead Letter Queue (DLQ) controls.
+   - 4-tier RBAC permission inspector (`admin`, `operator`, `auditor`, `viewer`) and global `Ctrl+K` `CommandPalette`.
+
 ---
 
 ## 🛠️ Technology Stack
 
-- **Frontend:** React.js 18 (Vite), Tailwind CSS, Recharts, Lucide React, Socket.io Client, Axios.
-- **Backend:** Node.js (v24), Express.js, Socket.io, JWT Authentication, Morgan.
+- **Frontend:** React.js 18 (Vite), Tailwind CSS, Recharts, Lucide React, Socket.io Client, Axios, Node ESM Math Verification.
+- **Backend:** Node.js (v24), Express.js, Socket.io, JWT Authentication, Morgan, RBAC Middleware, SHA-256 Audit Ledger.
 - **Persistence:** Dual-Mode Data Store (Pluggable JSON file storage with zero external DB dependencies, plus optional MongoDB adapter).
 - **Simulator:** Built-in multi-device environmental oscillation simulator with on-demand anomaly injection.
+
+---
+
+## ✅ Automated Verification & Testing Commands
+
+```bash
+# Run all 15 backend unit, integration & live HTTP smoke test suites (86 tests)
+npm --prefix backend test
+
+# Run backend health & Week 3 governance readiness diagnostics
+npm --prefix backend run verify
+
+# Verify all 7 frontend prognostics & DSP mathematical engines
+npm --prefix frontend run verify:math
+
+# Build optimized frontend production bundle
+npm --prefix frontend run build
+```
 
 ---
 
