@@ -23,6 +23,7 @@ const settingsRoutes = require('./routes/settingsRoutes');
 const simulatorRoutes = require('./routes/simulatorRoutes');
 const webhookRoutes = require('./routes/webhookRoutes');
 const governanceRoutes = require('./routes/governanceRoutes');
+const { initializeGovernanceState } = require('./services/governanceBootstrap');
 
 const app = express();
 const server = http.createServer(app);
@@ -93,20 +94,27 @@ app.use((err, req, res, next) => {
   });
 });
 
-// Start Server
-const PORT = config.port;
-server.listen(PORT, () => {
-  console.log('================================================================');
-  console.log(`🚀 NexusFlow Backend Server running on http://localhost:${PORT}`);
-  console.log(`📡 WebSocket server listening on port ${PORT}`);
-  console.log(`🏢 Infotact Solutions Internship Project - Ref: ITS/WEB/1849`);
-  console.log(`👨‍💻 Developer: Koneti Manikanth (manikanth9878@gmail.com)`);
-  console.log('================================================================');
+// Bootstrap Week 3 Governance state on initialization
+initializeGovernanceState();
 
-  // Auto-start IoT simulator if enabled
-  if (config.simulator.autoStart) {
-    iotSimulator.start();
-  }
-});
+// Start Server only when executed directly
+if (require.main === module) {
+  const PORT = config.port;
+  server.listen(PORT, () => {
+    console.log('================================================================');
+    console.log(`🚀 NexusFlow Backend Server running on http://localhost:${PORT}`);
+    console.log(`📡 WebSocket server listening on port ${PORT}`);
+    console.log(`🏢 Infotact Solutions Internship Project - Ref: ITS/WEB/1849`);
+    console.log(`👨‍💻 Developer: Koneti Manikanth (manikanth9878@gmail.com)`);
+    console.log('================================================================');
+
+    // Auto-start IoT simulator if enabled
+    if (config.simulator.autoStart) {
+      iotSimulator.start();
+    }
+  });
+}
+
+module.exports = { app, server, io };
 
 module.exports = { app, server, io };

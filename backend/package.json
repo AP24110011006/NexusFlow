@@ -5,7 +5,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "test": "node tests/ruleEngine.test.js && node tests/telemetryValidation.test.js && node tests/integration.test.js && node tests/webhookService.test.js && node tests/bufferService.test.js && node tests/throttleService.test.js && node tests/escalationService.test.js && node tests/rbacService.test.js && node tests/auditService.test.js && node tests/dlqService.test.js && node tests/silenceService.test.js && node tests/websocketService.test.js && node tests/governanceController.test.js && node tests/week3EndToEnd.test.js && node tests/liveServerSmoke.test.js",
+    "verify": "node scripts/health-check.js && node scripts/verify-week3-governance.js"
   },
   "keywords": [
     "iot",
