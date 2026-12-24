@@ -9,6 +9,7 @@ import {
   LineChart,
   FileText,
   Settings,
+  ShieldCheck,
   HelpCircle,
 } from 'lucide-react';
 import { useSocket } from '../context/SocketContext';
@@ -20,6 +21,7 @@ const NAV_ITEMS = [
   { name: 'Rule Engine', path: '/rules', icon: GitBranch, badge: 'Core' },
   { name: 'Alerts', path: '/alerts', icon: AlertTriangle, badge: 'alerts' },
   { name: 'Analytics', path: '/analytics', icon: LineChart, badge: null },
+  { name: 'Governance', path: '/governance', icon: ShieldCheck, badge: 'Core' },
   { name: 'Event Logs', path: '/logs', icon: FileText, badge: null },
   { name: 'Settings', path: '/settings', icon: Settings, badge: null },
 ];

@@ -20,12 +20,14 @@ import {
 import { ruleAPI, deviceAPI } from '../api/client';
 import CreateRuleModal from '../components/CreateRuleModal';
 import StatusBadge from '../components/StatusBadge';
+import { SegmentedControl, RuleCanvas } from '../components/common';
 
 export default function Rules() {
   const [rules, setRules] = useState([]);
   const [devices, setDevices] = useState([]);
   const [loading, setLoading] = useState(true);
   const [createModalOpen, setCreateModalOpen] = useState(false);
+  const [viewMode, setViewMode] = useState('list');
 
   // Quick Rule Sandbox test
   const [testRuleId, setTestRuleId] = useState('');
@@ -123,13 +125,24 @@ export default function Rules() {
           </p>
         </div>
 
-        <button
-          onClick={() => setCreateModalOpen(true)}
-          className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-cyan-500 hover:from-cyan-500 hover:to-cyan-400 text-white font-semibold text-xs shadow-lg shadow-cyan-600/25 transition-all self-start sm:self-auto"
-        >
-          <Plus className="w-4 h-4" />
-          Create New Rule
-        </button>
+        <div className="flex items-center gap-3 self-start sm:self-auto">
+          <SegmentedControl
+            value={viewMode}
+            onChange={setViewMode}
+            size="sm"
+            options={[
+              { id: 'list', label: 'Rule Cards' },
+              { id: 'canvas', label: 'Visual Canvas' },
+            ]}
+          />
+          <button
+            onClick={() => setCreateModalOpen(true)}
+            className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-600 to-cyan-500 hover:from-cyan-500 hover:to-cyan-400 text-white font-semibold text-xs shadow-lg shadow-cyan-600/25 transition-all"
+          >
+            <Plus className="w-4 h-4" />
+            Create New Rule
+          </button>
+        </div>
       </div>
 
       {/* Interactive Sandbox Test Banner */}
@@ -204,7 +217,10 @@ export default function Rules() {
         )}
       </div>
 
-      {/* Rules Grid */}
+      {/* Rules Grid or Visual Flow Canvas */}
+      {viewMode === 'canvas' ? (
+        <RuleCanvas />
+      ) : (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {rules.map((rule) => {
           return (
@@ -298,6 +314,7 @@ export default function Rules() {
           );
         })}
       </div>
+      )}
 
       <CreateRuleModal
         isOpen={createModalOpen}
