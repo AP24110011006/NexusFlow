@@ -1,13 +1,39 @@
-import React from 'react';
-import { Outlet } from 'react-router-dom';
+import React, { useState, useEffect } from 'react';
+import { Outlet, useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Sidebar from '../components/Sidebar';
 import SimulatorBar from '../components/SimulatorBar';
+import { CommandPalette } from '../components/common';
 import { useSocket } from '../context/SocketContext';
 import { AlertCircle, X } from 'lucide-react';
 
+const PALETTE_COMMANDS = [
+  { id: '/', label: 'Go to Telemetry Dashboard', category: 'Navigation', shortcut: 'G D' },
+  { id: '/devices', label: 'Manage IoT Sensor Devices', category: 'Navigation', shortcut: 'G S' },
+  { id: '/telemetry', label: 'Inspect Live Telemetry Stream', category: 'Navigation', shortcut: 'G T' },
+  { id: '/rules', label: 'Open Rule Engine & Visual Canvas', category: 'Engine', shortcut: 'G R' },
+  { id: '/alerts', label: 'View Active Alerts & Incident Queue', category: 'Operations', shortcut: 'G A' },
+  { id: '/analytics', label: 'Open Prognostics & Analytics Suite', category: 'Analytics', shortcut: 'G N' },
+  { id: '/governance', label: 'Open Governance, RBAC & Audit Console', category: 'Governance', shortcut: 'G V' },
+  { id: '/logs', label: 'Inspect System Event Logs', category: 'Compliance', shortcut: 'G L' },
+  { id: '/settings', label: 'Platform & Simulator Settings', category: 'System', shortcut: 'G C' },
+];
+
 export default function MainLayout() {
   const { recentNotification, clearNotification } = useSocket();
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const handleGlobalKey = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setPaletteOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleGlobalKey);
+    return () => window.removeEventListener('keydown', handleGlobalKey);
+  }, []);
 
   return (
     <div className="min-h-screen bg-slate-950 flex flex-col text-slate-100 font-sans">
@@ -61,6 +87,13 @@ export default function MainLayout() {
           </div>
         </main>
       </div>
+
+      <CommandPalette
+        isOpen={paletteOpen}
+        onClose={() => setPaletteOpen(false)}
+        commands={PALETTE_COMMANDS}
+        onSelectCommand={(cmd) => navigate(cmd.id)}
+      />
     </div>
   );
 }

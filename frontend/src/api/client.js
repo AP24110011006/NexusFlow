@@ -14,6 +14,20 @@ api.interceptors.request.use((config) => {
   if (token) {
     config.headers.Authorization = `Bearer ${token}`;
   }
+  try {
+    const rawUser = localStorage.getItem('nexus_user');
+    if (rawUser) {
+      const parsed = JSON.parse(rawUser);
+      const rawRole = (parsed.role || 'admin').toLowerCase();
+      const mappedRole = ['admin', 'operator', 'auditor', 'viewer'].includes(rawRole) ? rawRole : 'admin';
+      config.headers['x-user-role'] = mappedRole;
+      config.headers['x-user-id'] = parsed.id || parsed.email || 'usr_admin_01';
+    } else {
+      config.headers['x-user-role'] = 'admin';
+    }
+  } catch {
+    config.headers['x-user-role'] = 'admin';
+  }
   return config;
 });
 

@@ -12,6 +12,7 @@ import Alerts from './pages/Alerts';
 import Analytics from './pages/Analytics';
 import Logs from './pages/Logs';
 import Settings from './pages/Settings';
+import Governance from './pages/Governance';
 import Login from './pages/Login';
 
 // Protected Route wrapper
@@ -46,6 +47,7 @@ export default function App() {
                 <Route path="rules" element={<Rules />} />
                 <Route path="alerts" element={<Alerts />} />
                 <Route path="analytics" element={<Analytics />} />
+                <Route path="governance" element={<Governance />} />
                 <Route path="logs" element={<Logs />} />
                 <Route path="settings" element={<Settings />} />
               </Route>
